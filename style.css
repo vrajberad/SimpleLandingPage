@@ -1,0 +1,178 @@
+/* 1. RESET & BASICS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial Black', sans-serif; /* Bold font for a gym look */
+}
+
+body {
+    background-color: #1a1a1a; /* Dark background */
+    color: white;
+}
+
+.orange-text {
+    color: #ff6600; /* Vibrant Orange */
+}
+
+.full-page {
+    height: 100vh; /* This makes every section fit the screen perfectly */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 10%;
+}
+
+
+
+/* 2. NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    background-color: rgba(0,0,0,0.9);
+    height: 80px;
+    position: fixed; /* Always at the top */
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid #333;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    font-weight: normal;
+    text-transform: uppercase;
+    position: relative; /* For the cool hover line */
+    transition: 0.3s;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #ff6600;
+    left: 0;
+    bottom: -5px;
+    transition: 0.4s;
+}
+
+.nav-links a:hover::after {
+    width: 100%; /* Line grows from left to right */
+}
+
+.nav-links a:hover {
+    color: #ff6600;
+}
+
+
+.logo:hover img {
+    transform: scale(1.1) rotate(5deg); /* Fun interactive pop */
+}
+
+
+/* 3. HERO SECTION - Hard coded height */
+.hero {
+    height: 100vh; 
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                      url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 60px;
+    letter-spacing: 2px;
+}
+
+.cta-button {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    background-color: white;
+    color: #ff6600;
+    transform: scale(1.1);
+}
+
+.workout-bg {
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+                url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=2070');
+    background-size: cover;
+}
+
+
+
+.overlay-box {
+    border: 2px solid #ff6600;
+    padding: 50px;
+    background: rgba(255, 102, 0, 0.05);
+}
+
+
+/* 4. FEATURES - Manual spacing */
+.features {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.feature-container, .stats-grid {
+    display: flex;
+    gap: 30px;
+    margin-top: 50px;
+    width: 100%;
+}
+
+
+
+.stat-item {
+    background-color: #1a1a1a;
+    padding: 40px;
+    flex: 1; /* Makes them equal width */
+    border: 1px solid #333;
+    transition: 0.4s;
+}
+
+.card {
+    background-color: #222;
+    padding: 40px 20px;
+    width: 30%; /* Hard-coded width for 3 cards */
+    border-bottom: 5px solid #ff6600; /* Bottom border highlight */
+    transition: 0.3s;
+}
+
+.card:hover {
+    background-color: #333;
+    transform: translateY(-10px); /* Lifts the card on hover */
+}
+
+.workout-list {
+    list-style: none;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+footer {
+    padding: 40px;
+    text-align: center;
+    background-color: #111;
+    font-size: 12px;
+}

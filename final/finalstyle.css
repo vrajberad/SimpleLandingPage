@@ -1,0 +1,123 @@
+/* 1. GLOBAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial Black', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111;
+    color: white;
+}
+
+.orange-text {
+    color: #ff6600;
+}
+
+/* 2. THE FULLSCREEN LOGIC */
+.full-page {
+    height: 100vh; /* This makes every section fit the screen perfectly */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 10%;
+}
+
+/* 3. PROFESSIONAL NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    background-color: rgba(0,0,0,0.9);
+    height: 80px;
+    position: fixed; /* Always at the top */
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid #333;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    font-weight: normal;
+    text-transform: uppercase;
+    position: relative; /* For the cool hover line */
+    transition: 0.3s;
+}
+
+/* THE "PRO" HOVER EFFECT */
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #ff6600;
+    left: 0;
+    bottom: -5px;
+    transition: 0.4s;
+}
+
+.nav-links a:hover::after {
+    width: 100%; /* Line grows from left to right */
+}
+
+.nav-links a:hover {
+    color: #ff6600;
+}
+
+/* 4. SECTION BACKGROUNDS */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070');
+    background-size: cover;
+    background-position: center;
+}
+
+.workout-bg {
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+                url('https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=2070');
+    background-size: cover;
+}
+
+.overlay-box {
+    border: 2px solid #ff6600;
+    padding: 50px;
+    background: rgba(255, 102, 0, 0.05);
+}
+
+/* 5. CARDS & GRID */
+.feature-container, .stats-grid {
+    display: flex;
+    gap: 30px;
+    margin-top: 50px;
+    width: 100%;
+}
+
+.card, .stat-item {
+    background-color: #1a1a1a;
+    padding: 40px;
+    flex: 1; /* Makes them equal width */
+    border: 1px solid #333;
+    transition: 0.4s;
+}
+
+.card:hover {
+    border-color: #ff6600;
+    transform: translateY(-10px);
+}
+
+.workout-list {
+    list-style: none;
+    margin-top: 20px;
+    font-size: 20px;
+}
